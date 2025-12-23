@@ -30,7 +30,7 @@ public abstract class ChiseledBookshelfEnchanting_EnchantingTableBlockMixin {
 				else if ((server = world.getServer()) != null) serverWorld = server.getWorld(world.getRegistryKey());
 				int chiseledEnchantingBooks = 6;
 				if (serverWorld != null) {
-					chiseledEnchantingBooks = serverWorld.getGameRules().getInt(ChiseledBookshelfEnchanting.CHISELED_ENCHANTING_BOOKS);
+					chiseledEnchantingBooks = serverWorld.getGameRules().getValue(ChiseledBookshelfEnchanting.CHISELED_ENCHANTING_BOOKS);
 				}
 				int slots = 0;
 				for (BooleanProperty property : ChiseledBookshelfBlock.SLOT_OCCUPIED_PROPERTIES) {
